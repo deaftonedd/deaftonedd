@@ -6,7 +6,6 @@
  <img alt="Profile Banner" src="https://github.com/user-attachments/assets/bf8fd46f-f88b-4021-b201-9624e31544a8" 
   </picture width="500">
 
-
 <p align="center">
  $\color{#4C6670}\text{ DEAFF/TONE }$
 <p align="center">
