@@ -6,12 +6,13 @@
 <table border="0" align="center">
   <tr align="center"></tr>
     <th>
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/7324cd71-5939-4ca8-b7f1-20f3cc50260b" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/a761691b-ffc6-45d2-9e8d-f8ed4b0755d4" />
+
 
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=600&size=20&duration=3000&pause=1000&color=568754&center=true&vCenter=true&width=600&lines=youre+such+an+imbecile+;toughen+up+soldier."
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=600&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=youre+such+an+imbecile+;toughen+up+soldier."
        alt="Typing animation">
 
 <p align="center">
@@ -39,6 +40,7 @@
 <sub align="center">boo<sub>
   
 <p align="center">
-<img width="500" src="https://github.com/user-attachments/assets/234e6fb2-25d9-4a7a-b478-fd79e4f4545d"><br>
+<img width="500" src="https://github.com/user-attachments/assets/8a68f446-02bb-4aa3-8594-2bdf2bc7ade0"><br>
+
 
 
